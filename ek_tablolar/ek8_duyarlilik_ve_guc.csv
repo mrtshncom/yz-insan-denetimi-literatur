@@ -1,0 +1,63 @@
+﻿Analiz,Değişken,Birinci grup,İkinci grup,p ya da fark,q
+Birinci ve ikinci aşama,Açık denetim,"21/76 (%27,6)","29/64 (%45,3)","0,035",–
+Birinci ve ikinci aşama,Adlandırılmış kuram,"47/76 (%61,8)","24/64 (%37,5)","0,006",–
+Birinci ve ikinci aşama,Biçimsel kuram,"26/76 (%34,2)","17/64 (%26,6)","0,362",–
+Birinci ve ikinci aşama,Alana özgü kavramsal çerçeve,"21/76 (%27,6)","7/64 (%10,9)","0,019",–
+Birinci ve ikinci aşama,Türkçe,"11/76 (%14,5)","9/64 (%14,1)","1,000",–
+Birinci ve ikinci aşama,Güven ayarı,"25/76 (%32,9)","24/64 (%37,5)","0,597",–
+Birinci ve ikinci aşama,Karar yetkisi,"25/76 (%32,9)","30/64 (%46,9)","0,118",–
+Birinci ve ikinci aşama,Hesap verebilirlik,"11/76 (%14,5)","11/64 (%17,2)","0,816",–
+Birinci ve ikinci aşama,Şeffaflık,"9/76 (%11,8)","14/64 (%21,9)","0,169",–
+Birinci ve ikinci aşama,Adalet ve meşruiyet algısı,"18/76 (%23,7)","7/64 (%10,9)","0,075",–
+Birinci ve ikinci aşama,Örgütsel denetim tasarımı,"27/76 (%35,5)","26/64 (%40,6)","0,601",–
+Birinci ve ikinci aşama,Yetkinlik ve rol dönüşümü,"23/76 (%30,3)","20/64 (%31,2)","1,000",–
+Birinci ve ikinci aşama,Benimseme ve fayda,"13/76 (%17,1)","12/64 (%18,8)","0,828",–
+Yayın türüne göre tabakalı (derleme),Benimseme ve fayda,"7/13 (%53,8)","3/19 (%15,8)","0,049",–
+Yayın türüne göre tabakalı (öteki),Benimseme ve fayda,"4/7 (%57,1)","11/101 (%10,9)","0,007",–
+Mantel ve Haenszel birleşik testi,Benimseme ve fayda,"ORₘₕ = 7,87",–,"< 0,001","0,004"
+Yayın türüne göre tabakalı (derleme),Adlandırılmış kuram,"2/13 (%15,4)","7/19 (%36,8)","0,249",–
+Yayın türüne göre tabakalı (öteki),Adlandırılmış kuram,"1/7 (%14,3)","61/101 (%60,4)","0,040",–
+Mantel ve Haenszel birleşik testi,Adlandırılmış kuram,"ORₘₕ = 0,19",–,"0,020","0,060"
+Yayın türüne göre tabakalı (derleme),Biçimsel kuram,"1/13 (%7,7)","5/19 (%26,3)","0,361",–
+Yayın türüne göre tabakalı (öteki),Biçimsel kuram,"1/7 (%14,3)","36/101 (%35,6)","0,418",–
+Mantel ve Haenszel birleşik testi,Biçimsel kuram,"ORₘₕ = 0,27",–,"0,155","0,233"
+Yayın türüne göre tabakalı (derleme),Açık denetim,"2/13 (%15,4)","4/19 (%21,1)","1,000",–
+Yayın türüne göre tabakalı (öteki),Açık denetim,"5/7 (%71,4)","39/101 (%38,6)","0,118",–
+Mantel ve Haenszel birleşik testi,Açık denetim,"ORₘₕ = 1,82",–,"0,470","0,470"
+Yayın türüne göre tabakalı (derleme),Karar yetkisi,"2/13 (%15,4)","7/19 (%36,8)","0,249",–
+Yayın türüne göre tabakalı (öteki),Karar yetkisi,"1/7 (%14,3)","45/101 (%44,6)","0,235",–
+Mantel ve Haenszel birleşik testi,Karar yetkisi,"ORₘₕ = 0,26",–,"0,081","0,161"
+Yayın türüne göre tabakalı (derleme),Güven ayarı,"3/13 (%23,1)","5/19 (%26,3)","1,000",–
+Yayın türüne göre tabakalı (öteki),Güven ayarı,"1/7 (%14,3)","40/101 (%39,6)","0,249",–
+Mantel ve Haenszel birleşik testi,Güven ayarı,"ORₘₕ = 0,50",–,"0,420","0,470"
+Türkçe ve Norveç 1. düzey İngilizce,Açık denetim,"7/20 (%35,0)","32/88 (%36,4)","1,000","1,000"
+Türkçe ve Norveç 1. düzey İngilizce,Adlandırılmış kuram,"3/20 (%15,0)","50/88 (%56,8)","< 0,001","0,002"
+Türkçe ve Norveç 1. düzey İngilizce,Biçimsel kuram,"2/20 (%10,0)","29/88 (%33,0)","0,054","0,068"
+Türkçe ve Norveç 1. düzey İngilizce,Benimseme ve fayda,"11/20 (%55,0)","14/88 (%15,9)","< 0,001","0,002"
+Türkçe ve Norveç 1. düzey İngilizce,Karar yetkisi,"3/20 (%15,0)","36/88 (%40,9)","0,038","0,064"
+Norveç 1. ve 2. düzey İngilizce,Açık denetim,"32/88 (%36,4)","11/32 (%34,4)",–,–
+Norveç 1. ve 2. düzey İngilizce,Adlandırılmış kuram,"50/88 (%56,8)","18/32 (%56,2)",–,–
+Norveç 1. ve 2. düzey İngilizce,Biçimsel kuram,"29/88 (%33,0)","12/32 (%37,5)",–,–
+Norveç 1. ve 2. düzey İngilizce,Benimseme ve fayda,"14/88 (%15,9)","0/32 (%0,0)",–,–
+Norveç 1. ve 2. düzey İngilizce,Karar yetkisi,"36/88 (%40,9)","16/32 (%50,0)",–,–
+Norveç 1. ve 2. düzey İngilizce,Güven ayarı,"32/88 (%36,4)","13/32 (%40,6)",–,–
+Lojistik model: Açık denetim,Türkçe yayın,"OR = 1,71","[0,52, 5,62]","0,379",–
+Lojistik model: Açık denetim,Derleme,"OR = 0,27","[0,09, 0,81]","0,020",–
+Lojistik model: Açık denetim,Norveç 2. düzey,"OR = 0,85","[0,36, 2,03]","0,721",–
+Lojistik model: Açık denetim,Yayın yılı,"OR = 1,13","[0,95, 1,36]","0,174",–
+Lojistik model: Adlandırılmış kuram,Türkçe yayın,"OR = 0,19","[0,05, 0,73]","0,015",–
+Lojistik model: Adlandırılmış kuram,Derleme,"OR = 0,44","[0,17, 1,11]","0,084",–
+Lojistik model: Adlandırılmış kuram,Norveç 2. düzey,"OR = 0,94","[0,41, 2,15]","0,885",–
+Lojistik model: Adlandırılmış kuram,Yayın yılı,"OR = 0,99","[0,84, 1,17]","0,914",–
+"Tam metin, Türkçe ve İngilizce",Açık denetim,"9/20 (%45,0)","28/39 (%71,8)","0,053","0,053"
+"Tam metin, Türkçe ve İngilizce",Adlandırılmış kuram,"5/20 (%25,0)","26/39 (%66,7)","0,005","0,016"
+"Tam metin, Türkçe ve İngilizce",Biçimsel kuram,"4/20 (%20,0)","19/39 (%48,7)","0,048","0,053"
+"Tam metin, sonuç ve çerçeve düzeyi",Açık denetim,"9/20 (%45,0)","23/39 (%59,0)","0,409",–
+"Tam metin, yayın türüne göre (derleme)",Açık denetim,"4/13 (%30,8)","6/8 (%75,0)","0,080",–
+"Tam metin, yayın türüne göre (öteki)",Açık denetim,"5/7 (%71,4)","22/31 (%71,0)","1,000",–
+"Tam metin, Mantel ve Haenszel",Açık denetim,"ORₘₕ = 0,42",–,"0,293",–
+"Tam metin, yayın türüne göre (derleme)",Adlandırılmış kuram,"2/13 (%15,4)","4/8 (%50,0)","0,146",–
+"Tam metin, yayın türüne göre (öteki)",Adlandırılmış kuram,"3/7 (%42,9)","22/31 (%71,0)","0,203",–
+"Tam metin, Mantel ve Haenszel",Adlandırılmış kuram,"ORₘₕ = 0,25",–,"0,068",–
+En küçük saptanabilir fark (%80 güç),Açık denetim,"%7,1 ya da %69,8","%35,8","28,7 ve 34,0 puan",–
+En küçük saptanabilir fark (%80 güç),Adlandırılmış kuram,"%22,0 ya da %87,8","%56,7","34,7 ve 31,1 puan",–

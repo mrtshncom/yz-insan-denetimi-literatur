@@ -1,0 +1,11 @@
+﻿Alan,Açıklama
+Ad,Dijital iş yönetiminde yapay zekâ ve insan denetimi literatür veri seti
+Kapsam,"Crossref kayıtları, 2016–2026, Türkçe ve İngilizce hakemli dergi makaleleri"
+Birim,"Makale (140 kodlanmış çalışma, 76'sı birinci ve 64'ü ikinci aşamadan, 59 tam metin doğrulaması), iki aşamada 7.452 tekil tarama kaydı, ikinci aşamada başlık ve özet düzeyinde taranan 405 kayıt ve 40 kayıtlık duyarlılık örneklemi"
+Depodaki dosyalar,Ek 1–9 tabloları (CSV ve XLSX) ve makale şekilleri (PNG)
+İstek üzerine sağlanan dosyalar,"Ham Crossref yanıtları, otomatik eleme ve ön filtre kayıtları, başlık ve özet tarama kararları, dahil edilen çalışmalar listesi, özet ve tam metin kodlama tabloları, tam metin erişim kayıtları, analiz çıktıları ve tüm Python betikleri"
+Betik zinciri,"Tarama, otomatik eleme, OpenAlex zenginleştirme, ön filtre, kaynak niteliği, dahil kümesi, analiz, akış, tam metin, doygunluk, simetrik Türkçe tarama, başlık ve özet duyarlılığı, genişletilmiş tarama ve şekil betikleri"
+Yazılım,"Python 3.13.18, pandas 3.0.5, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0, matplotlib 3.11.2"
+Veri kökeni,Tüm kayıtlar açık arayüzlerden alınan gerçek yayın kayıtlarıdır
+Lisans,Tablolar ve şekiller CC BY 4.0
+Erişim,https://github.com/mrtshncom/yz-insan-denetimi-literatur
