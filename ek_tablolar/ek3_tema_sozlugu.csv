@@ -1,5 +1,5 @@
 ﻿Kod,Tema,Tanım,Özgün sözlük ifadeleri,Kalibre ifadeler (eşik)
-G,Güven ayarı,"Yapay zekâya aşırı dayanma, kaçınma ya da güvenin başarımla örtüşmesi","trust | güven, relian | rely, aversion | kaçınma, appreciation, automation bias, complacen, advice","trust | güven, aversion | kaçınma, relian | rely (eşik 1)"
+G,Güven ayarı,"Yapay zekâya aşırı uyma, kaçınma ya da güvenin başarımla örtüşmesi","trust | güven, relian | rely, aversion | kaçınma, appreciation, automation bias, complacen, advice","trust | güven, aversion | kaçınma, relian | rely (eşik 1)"
 Y,Karar yetkisi,"Kararın insan ile yapay zekâ arasında paylaşımı, devri ve iş bölümü","delegat | devret, division of labo | iş bölümü, allocat, authority | yetki, decision right, augment, automat","allocat, delegat | devret, automat, division of labo | iş bölümü, augment (eşik 1)"
 H,Hesap verebilirlik,"Sorumluluğun atanması, gerekçelendirme ve hesap verme","accountab | hesap verebil, responsib | sorumlu, blame, liabil",accountab | hesap verebil (eşik 1)
 S,Şeffaflık,"Açıklanabilirlik, gerekçe sunma ve opaklık","transparen | şeffaf, explainab | açıklanabil, explanation, rationale, opaque | opacity","transparen | şeffaf, opaque | opacity, explainab | açıklanabil (eşik 1)"

@@ -3,9 +3,13 @@ Ad,Dijital iş yönetiminde yapay zekâ ve insan denetimi literatür veri seti
 Kapsam,"Crossref kayıtları, 2016–2026, Türkçe ve İngilizce hakemli dergi makaleleri"
 Birim,"Makale (140 kodlanmış çalışma, 76'sı birinci ve 64'ü ikinci aşamadan, 59 tam metin doğrulaması), iki aşamada 7.452 tekil tarama kaydı, ikinci aşamada başlık ve özet düzeyinde taranan 405 kayıt ve 40 kayıtlık duyarlılık örneklemi"
 Depodaki dosyalar,"Çevrim içi ekler belgesi (Ek 1–18, PDF ve DOCX), ek tabloları (CSV ve XLSX) ve şekiller (PNG)"
-İstek üzerine sağlanan dosyalar,"Ham Crossref yanıtları, otomatik eleme ve ön filtre kayıtları, başlık ve özet tarama kararları, dâhil edilen çalışmalar listesi, özet ve tam metin kodlama tabloları, tam metin erişim kayıtları, analiz çıktıları ve tüm Python betikleri"
+İstek üzerine paylaşılan dosyalar,"Ham Crossref yanıtları, otomatik eleme ve ön filtre kayıtları, başlık ve özet tarama kararları, dâhil edilen çalışmalar listesi, özet ve tam metin kodlama tabloları, tam metin erişim kayıtları, analiz çıktıları ve tüm Python betikleri"
 Betik zinciri,"Tarama, otomatik eleme, OpenAlex zenginleştirme, ön filtre, kaynak niteliği, dâhil kümesi, analiz, akış, tam metin, doygunluk, simetrik Türkçe tarama, başlık ve özet duyarlılığı, genişletilmiş tarama ve şekil betikleri"
 Yazılım,"Python 3.13.18, pandas 3.0.5, NumPy 2.5.3, SciPy 1.18.1, statsmodels 0.15.0, matplotlib 3.11.2"
-Veri kökeni,Tüm kayıtlar açık arayüzlerden alınan gerçek yayın kayıtlarıdır
+Değişkenler,"Künye ve DOI, dil, aşama, yapılanma, en fazla üç tema, yöntem, bağlam, çözümleme düzeyi, kuram ve kuram türü, sonuç türü, açık denetim kodu, raporlama yeterliliği maddeleri ve endeksi, tam metin kodları (Ek 2 ve Ek 12)"
+Eksik değerler,Raporlama yeterliliği maddeleri çalışma türüne uygulanamadığında boş bırakılmış ve endeks uygulanabilir maddeler üzerinden hesaplanmıştır. Tam metne erişilemeyen 81 çalışmada tam metin kodu yoktur
+Veri kökeni ve gerçeklik denetimi,"Tüm kayıtlar Crossref, OpenAlex, Unpaywall ve DergiPark açık arayüzlerinden alınan gerçek yayın kayıtlarıdır. Her kayıt DOI ile Crossref'te yeniden çözümlenmiş, geri çekme kaydı denetlenmiştir. Sentetik ya da üretilmiş kayıt yoktur"
+Sınırlılıklar,"Tek veri kaynağı, dizge başına ilgililik sıralamasının ilk 600 kaydı, özet düzeyinde tek kodlayıcı, açık erişimle sınırlı tam metin alt kümesi (makalenin Bölüm 6'sı)"
+Sürüm,"Tarama tarihi 28 Kasım 2026, veri seti sürümü 1.0"
 Lisans,Tablolar ve şekiller CC BY 4.0
 Erişim,Makalenin Bölüm 3.5'inde verilen depo bağlantısı
