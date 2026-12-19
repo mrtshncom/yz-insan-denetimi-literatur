@@ -1,17 +1,17 @@
 ﻿Analiz,Değişken,Birinci grup,İkinci grup,p ya da fark,q
-Birinci ve ikinci aşama,Açık denetim,"21/76 (%27,6)","29/64 (%45,3)","0,035",–
-Birinci ve ikinci aşama,Adlandırılmış kuram,"47/76 (%61,8)","24/64 (%37,5)","0,006",–
-Birinci ve ikinci aşama,Biçimsel kuram,"26/76 (%34,2)","17/64 (%26,6)","0,362",–
-Birinci ve ikinci aşama,Alana özgü kavramsal çerçeve,"21/76 (%27,6)","7/64 (%10,9)","0,019",–
-Birinci ve ikinci aşama,Türkçe,"11/76 (%14,5)","9/64 (%14,1)","1,000",–
-Birinci ve ikinci aşama,Güven ayarı,"25/76 (%32,9)","24/64 (%37,5)","0,597",–
-Birinci ve ikinci aşama,Karar yetkisi,"25/76 (%32,9)","30/64 (%46,9)","0,118",–
-Birinci ve ikinci aşama,Hesap verebilirlik,"11/76 (%14,5)","11/64 (%17,2)","0,816",–
-Birinci ve ikinci aşama,Şeffaflık,"9/76 (%11,8)","14/64 (%21,9)","0,169",–
-Birinci ve ikinci aşama,Adalet ve meşruiyet algısı,"18/76 (%23,7)","7/64 (%10,9)","0,075",–
-Birinci ve ikinci aşama,Örgütsel denetim tasarımı,"27/76 (%35,5)","26/64 (%40,6)","0,601",–
-Birinci ve ikinci aşama,Yetkinlik ve rol dönüşümü,"23/76 (%30,3)","20/64 (%31,2)","1,000",–
-Birinci ve ikinci aşama,Benimseme ve fayda,"13/76 (%17,1)","12/64 (%18,8)","0,828",–
+Birinci ve ikinci aşama,Açık denetim,"21/76 (%27,6)","29/64 (%45,3)","0,035","0,150"
+Birinci ve ikinci aşama,Adlandırılmış kuram,"47/76 (%61,8)","24/64 (%37,5)","0,006","0,083"
+Birinci ve ikinci aşama,Biçimsel kuram,"26/76 (%34,2)","17/64 (%26,6)","0,362","0,672"
+Birinci ve ikinci aşama,Alana özgü kavramsal çerçeve,"21/76 (%27,6)","7/64 (%10,9)","0,019","0,123"
+Birinci ve ikinci aşama,Türkçe,"11/76 (%14,5)","9/64 (%14,1)","1,000","1,000"
+Birinci ve ikinci aşama,Güven ayarı,"25/76 (%32,9)","24/64 (%37,5)","0,597","0,868"
+Birinci ve ikinci aşama,Karar yetkisi,"25/76 (%32,9)","30/64 (%46,9)","0,118","0,307"
+Birinci ve ikinci aşama,Hesap verebilirlik,"11/76 (%14,5)","11/64 (%17,2)","0,816","0,978"
+Birinci ve ikinci aşama,Şeffaflık,"9/76 (%11,8)","14/64 (%21,9)","0,169","0,365"
+Birinci ve ikinci aşama,Adalet ve meşruiyet algısı,"18/76 (%23,7)","7/64 (%10,9)","0,075","0,244"
+Birinci ve ikinci aşama,Örgütsel denetim tasarımı,"27/76 (%35,5)","26/64 (%40,6)","0,601","0,868"
+Birinci ve ikinci aşama,Yetkinlik ve rol dönüşümü,"23/76 (%30,3)","20/64 (%31,2)","1,000","1,000"
+Birinci ve ikinci aşama,Benimseme ve fayda,"13/76 (%17,1)","12/64 (%18,8)","0,828","0,978"
 Yayın türüne göre tabakalı (derleme),Benimseme ve fayda,"7/13 (%53,8)","3/19 (%15,8)","0,049",–
 Yayın türüne göre tabakalı (öteki),Benimseme ve fayda,"4/7 (%57,1)","11/101 (%10,9)","0,007",–
 Mantel ve Haenszel birleşik testi,Benimseme ve fayda,"ORₘₕ = 7,87",–,"< 0,001","0,004"

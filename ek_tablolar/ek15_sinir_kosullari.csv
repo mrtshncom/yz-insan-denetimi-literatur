@@ -1,0 +1,15 @@
+﻿Eksen,Çalışma,Kanıt,Gözlenen yön
+Görev karmaşıklığı ve zorluğu,Omura ve Francisco (2025),İki deney ve tematik çözümleme,"Yüksek karmaşıklık devretme niyetini artırmakta, son kararın insanda kalması yeğlenmektedir"
+Görev karmaşıklığı ve zorluğu,Schneider ve Leyer (2019),"Deney, 310 katılımcı","Seçim karmaşıklığının etkisi görülmemekte, düşük durumsal farkındalık devretmeyi artırmaktadır"
+Görev karmaşıklığı ve zorluğu,Fügener vd. (2026),Analitik model ve deney,"Kolay görevde otomasyon, benzer başarımda güçlendirme, zor görevde yapay zekâsız insan kararı"
+Algoritma türü,Cao vd. (2026),"Anket, yöneticiler","Karar karmaşıklığı üretken yapay zekânın algılanan etkinliğini zayıflatmakta, tahmine dayalı yapay zekâyı etkilememektedir"
+Algoritma türü,Zercher vd. (2025),"Deney, 81 takım, üretken yapay zekâ","Merkezî bilgide doğruluk artmakta, asimetrik bilgide takımlar insan takımlarını geçememektedir"
+Algoritma başarımı,Luong vd. (2026),"Rastgele kontrollü deney, kredi kararları",Teşvik uyumu tahmin gücü düşük olduğunda daha etkilidir ve ortak başarım deneyimle artmaktadır
+Algoritma başarımı,Chen vd. (2026),"Laboratuvar ve alan deneyi, uygulayıcı görüşmeleri, stok kararları","Pekiştirmeli öğrenme aracı durağan koşullarda maliyeti düşürmekte, oynak koşullarda sınırlı kalmaktadır"
+Algoritma başarımı,Sun vd. (2022),"Rastgele alan deneyi, depo operasyonları","Sapmaların bir bölümü işçinin daha fazla bilgisinden doğmakta, sapmaları öngören algoritma paketleme süresini kısaltmaktadır"
+Paydaş ve etkileşim,Moritz vd. (2026),"Meta analiz, 53 çalışma","Adalet ve güven algısıyla olumsuz bağ, etkileşim türüne ve karar kapsamına bağlı"
+Paydaş ve etkileşim,Sharma (2026),Kavramsal,"Tutarlılık, tarafsızlık ve öngörülebilirlik algısında algoritmik denetim yeğlenebilmektedir"
+Uzmanlık,Kauttonen vd. (2026),"Faktöriyel senaryo deneyi, 1.156 uzman bilgi çalışanı","Yönetim tarzı en güçlü yordayıcıdır, aşinalık güven ve lider ile üye etkileşimine göre daha zayıf bağlantılıdır"
+Uzmanlık,Cerar (2026),"Alan deneyi, 88 uzman yönetici ve 11 görüşme","Birikimli anlaşmazlık dayanmayı azaltmakta, yüksek iş yükü beklentisi bu etkiyi zayıflatmaktadır"
+Uzmanlık,Jia vd. (2026),"Deney, 879 katılımcı, üretken yapay zekâ",Olumsuz yorumlarda yapay zekâ taslağını deneyimli çalışanın düzeltmesi en yüksek memnuniyeti sağlamaktadır
+Uzmanlık,Singer vd. (2026),Dört simülasyon deneyi,"Fırsat değerlendirmesi yapay zekâ desteğini yeğlemeyi artırmakta, etki alan deneyimi yüksek katılımcılarda görülmektedir"

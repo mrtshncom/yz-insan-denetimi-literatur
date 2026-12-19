@@ -1,0 +1,7 @@
+﻿Kural,Dışlama koşulu,Terimler
+K1,Başlık alanı boş olan kayıt,–
+K2,Yayın yılı 2016'dan önce ya da eksik olan kayıt,–
+K3,Başlıkta yapay zekâ ya da algoritma terimi bulunmaması,"artificial intelligence, AI, machine learning, algorithm, automat, intelligent system, generative, chatbot, large language model, LLM, yapay zek, algoritm, otomasyon, makine öğren, üretken"
+K4 (insan rolü),Başlıkta insan rolü terimi bulunmaması,"human, oversight, control, in the loop, accountab, delegat, augment, collaborat, aversion, appreciation, automation bias, trust, discretion, insan, denetim, kontrol, hesap verebil, güven, iş birliğ, algorithmic management, algoritmik yönetim"
+K4 (yönetim),Başlıkta yönetim terimi bulunmaması,"manag, organi(s ya da z), business, firm, workplace, work, employ, decision, enterprise, human resource, HR, HRM, leader, yönetim, işletme, örgüt, kurum, çalışan, insan kaynak, karar, liderl, iş, gig, platform"
+K5,Başlıkta kapsam dışı alan terimi bulunması,"clinic, patient, medic, health, hospital, radiolog, surg, nurs, diagnos, student, teach, educat, school, learning analytics, court, judicial, legal, law, military, weapon, warfare, vehicle, driving, pilot, aviation, sağlık, hasta, eğitim, öğrenci, hukuk, askeri"

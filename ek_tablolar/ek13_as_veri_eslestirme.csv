@@ -1,0 +1,5 @@
+﻿Soru,Boşluk,Kod alanları,Analiz,Çıktı
+AS1,Kuramsal,"Yapılanma, tema, birincil tema, kuram türü, açık denetim","Sıklık, Wilson aralığı, çapraz tablo, Jaccard, kuram ailesi duyarlılığı","Bölüm 4.2, Ek 2, Ek 14, Ek 18"
+AS2,Yöntemsel,"Yöntem, sonuç türü, açık denetim, uyarlanmış raporlama endeksi, tam metin kodları","Çapraz tablo, sınır koşulları sentezi, duyarlılık alt kümesi, kappa ve sözlük kalibrasyonu, McNemar kesin testi, tabakalı kestirim, sonlu anakütle düzeltmeli varyans ve özyükleme aralığı, erişim dengesi testleri, tam metin kesişim analizleri","Şekil 2a, Bölüm 4.3, Bölüm 4.5, Ek 4, Ek 5, Ek 15, Ek 18"
+AS3,Bağlamsal,"Yayın dili, yayın türü, kaynak düzeyi, tema, kuram, açık denetim","Fisher kesin testi, Benjamini ve Hochberg, Agresti ve Caffo aralığı, en küçük saptanabilir fark, Mantel ve Haenszel tabakalı testi, lojistik regresyon, Norveç düzeylerine göre duyarlılık, tam metin dil karşılaştırması, simetrik dizgeler ve tarama doygunluğu","Tablo 1, Şekil 2b, Bölüm 4.4, Ek 6, Ek 8, Ek 17"
+Çerçeve,Üç boşluğun birleşimi,AS1–AS3 çıktıları,"Mantıksal çıkarım, sınanacak savlar","Şekil 3, Ek 16"
